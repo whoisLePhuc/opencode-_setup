@@ -1,0 +1,26 @@
+# Secrets (gitignored — never commit API keys)
+secrets/
+*.local.*
+*.secret.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+node_modules/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Platform-specific skill duplicates (redundant copies for other AI editors)
+.claude/
+.cursor/
+.gemini/
+.codex/
+.windsurf/
+.opencode/
+.codex-env/
